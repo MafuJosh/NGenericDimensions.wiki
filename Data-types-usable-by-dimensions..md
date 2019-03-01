@@ -1,4 +1,4 @@
-Each dimension has generic constraints on the data type of the value to limit what can be used.  Below are the core value types provided by .NET and the interfaces they have:
+Each dimension has generic constraints on the data type of the value to limit what can be used.  Below are the primitives provided by .NET and the interfaces they have:
 
 | ValueType          | **struct** | IConvertible | **IComparable** | **IFormattable** | **IComparable<>** | **IEquatable<>** |
 | ------------------ | ---------- | ------------ | --------------- | ---------------- | ----------------- | ---------------- |
